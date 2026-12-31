@@ -24,12 +24,6 @@ export const currenciesData = [
     number: '51',
   },
   {
-    code: 'ANG',
-    decimals: 2,
-    name: 'Netherlands Antillean guilder',
-    number: '532',
-  },
-  {
     code: 'AOA',
     decimals: 2,
     name: 'Angolan kwanza',
@@ -76,12 +70,6 @@ export const currenciesData = [
     decimals: 2,
     name: 'Bangladeshi taka',
     number: '50',
-  },
-  {
-    code: 'BGN',
-    decimals: 2,
-    name: 'Bulgarian lev',
-    number: '975',
   },
   {
     code: 'BHD',
@@ -144,10 +132,10 @@ export const currenciesData = [
     number: '72',
   },
   {
-    code: 'BYR',
-    decimals: 0,
+    code: 'BYN',
+    decimals: 2,
     name: 'Belarusian ruble',
-    number: '974',
+    number: '933',
   },
   {
     code: 'BZD',
@@ -220,12 +208,6 @@ export const currenciesData = [
     decimals: 2,
     name: 'Costa Rican colon',
     number: '188',
-  },
-  {
-    code: 'CUC',
-    decimals: 2,
-    name: 'Cuban convertible peso',
-    number: '931',
   },
   {
     code: 'CUP',
@@ -364,12 +346,6 @@ export const currenciesData = [
     decimals: 2,
     name: 'Honduran lempira',
     number: '340',
-  },
-  {
-    code: 'HRK',
-    decimals: 2,
-    name: 'Croatian kuna',
-    number: '191',
   },
   {
     code: 'HTG',
@@ -522,18 +498,6 @@ export const currenciesData = [
     number: '426',
   },
   {
-    code: 'LTL',
-    decimals: 2,
-    name: 'Lithuanian litas',
-    number: '440',
-  },
-  {
-    code: 'LVL',
-    decimals: 2,
-    name: 'Latvian lats',
-    number: '428',
-  },
-  {
     code: 'LYD',
     decimals: 3,
     name: 'Libyan dinar',
@@ -582,10 +546,10 @@ export const currenciesData = [
     number: '446',
   },
   {
-    code: 'MRO',
-    decimals: 0,
+    code: 'MRU',
+    decimals: 2,
     name: 'Mauritanian ouguiya',
-    number: '478',
+    number: '929',
   },
   {
     code: 'MUR',
@@ -786,10 +750,10 @@ export const currenciesData = [
     number: '654',
   },
   {
-    code: 'SLL',
-    decimals: 0,
+    code: 'SLE',
+    decimals: 2,
     name: 'Sierra Leonean leone',
-    number: '694',
+    number: '925',
   },
   {
     code: 'SOS',
@@ -810,10 +774,16 @@ export const currenciesData = [
     number: '728',
   },
   {
-    code: 'STD',
-    decimals: 0,
+    code: 'STN',
+    decimals: 2,
     name: 'São Tomé and Príncipe dobra',
-    number: '678',
+    number: '930',
+  },
+  {
+    code: 'SVC',
+    decimals: 2,
+    name: 'Salvadoran colón',
+    number: '222',
   },
   {
     code: 'SYP',
@@ -906,12 +876,6 @@ export const currenciesData = [
     number: '997',
   },
   {
-    code: 'USS',
-    decimals: 2,
-    name: 'United States dollar (same day) (funds code) (one source[who?] claims it is no longer used, but it is still on the ISO 4217-MA list)',
-    number: '998',
-  },
-  {
     code: 'UYI',
     decimals: 0,
     name: 'Uruguay Peso en Unidades Indexadas (URUIURUI) (funds code)',
@@ -924,16 +888,28 @@ export const currenciesData = [
     number: '858',
   },
   {
+    code: 'UYW',
+    decimals: 4,
+    name: 'Uruguayan Unidad Previsional (funds code)',
+    number: '927',
+  },
+  {
     code: 'UZS',
     decimals: 2,
     name: 'Uzbekistan som',
     number: '860',
   },
   {
-    code: 'VEF',
+    code: 'VED',
     decimals: 2,
-    name: 'Venezuelan bolívar fuerte',
-    number: '937',
+    name: 'Venezuelan bolívar soberano',
+    number: '926',
+  },
+  {
+    code: 'VES',
+    decimals: 2,
+    name: 'Venezuelan bolívar soberano',
+    number: '928',
   },
   {
     code: 'VND',
@@ -952,6 +928,12 @@ export const currenciesData = [
     decimals: 2,
     name: 'Samoan tala',
     number: '882',
+  },
+  {
+    code: 'XAD',
+    decimals: 2,
+    name: 'Arab accounting dinar (funds code)',
+    number: '396',
   },
   {
     code: 'XAF',
@@ -1002,16 +984,16 @@ export const currenciesData = [
     number: '951',
   },
   {
+    code: 'XCG',
+    decimals: 2,
+    name: 'Caribbean guilder',
+    number: '532',
+  },
+  {
     code: 'XDR',
     decimals: 0,
     name: 'Special drawing rights',
     number: '960',
-  },
-  {
-    code: 'XFU',
-    decimals: 0,
-    name: 'UIC franc (special settlement currency)',
-    number: 'Nil',
   },
   {
     code: 'XOF',
@@ -1038,10 +1020,22 @@ export const currenciesData = [
     number: '962',
   },
   {
+    code: 'XSU',
+    decimals: 0,
+    name: 'Sucre',
+    number: '994',
+  },
+  {
     code: 'XTS',
     decimals: 0,
     name: 'Code reserved for testing purposes',
     number: '963',
+  },
+  {
+    code: 'XUA',
+    decimals: 0,
+    name: 'ADB unit of account',
+    number: '965',
   },
   {
     code: 'XXX',
@@ -1066,5 +1060,11 @@ export const currenciesData = [
     decimals: 2,
     name: 'Zambian kwacha',
     number: '967',
+  },
+  {
+    code: 'ZWG',
+    decimals: 2,
+    name: 'Zimbabwe Gold',
+    number: '924',
   },
 ];
