@@ -79,6 +79,8 @@ Countries.get('ZZ' as CountryCode); // throws
 
 Returns the currency, or throws `No data for currency code <code>.`. Every member of `CurrencyCode` resolves.
 
+The codes follow [ISO 4217 List One](https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html) as published on 2026-09-17. Withdrawn codes such as `HRK` and `BYR` no longer resolve.
+
 ```typescript
 Currencies.get(CurrencyCode.JPY).getDecimals(); // 0
 ```

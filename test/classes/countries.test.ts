@@ -75,6 +75,31 @@ describe('Countries', () => {
       expect(resolvable).toHaveLength(247);
     });
 
+    it('should return current currency codes with the main currency first', () => {
+      const cases: [CountryCode, string[]][] = [
+        [CountryCode.BG, ['EUR']],
+        [CountryCode.BY, ['BYN']],
+        [CountryCode.CU, ['CUP']],
+        [CountryCode.CW, ['XCG']],
+        [CountryCode.HR, ['EUR']],
+        [CountryCode.MR, ['MRU']],
+        [CountryCode.SL, ['SLE']],
+        [CountryCode.ST, ['STN']],
+        [CountryCode.SV, ['USD', 'SVC']],
+        [CountryCode.SX, ['XCG']],
+        [CountryCode.UY, ['UYU', 'UYI', 'UYW']],
+        [CountryCode.VE, ['VES', 'VED']],
+        [CountryCode.ZW, ['ZWG', 'USD', 'ZAR', 'BWP', 'GBP', 'EUR']],
+      ];
+
+      for (const [code, expected] of cases) {
+        const country = Countries.get(code);
+        expect(country.getMainCurrency().getCode(), code).toBe(expected[0]);
+        const codes = country.getCurrencies().map((currency) => currency.getCode());
+        expect(codes, code).toEqual(expected);
+      }
+    });
+
     it('should give every country a currency, a language and an english name', () => {
       for (const code of resolvable) {
         const country = Countries.get(code);

@@ -34,6 +34,37 @@ describe('Currencies', () => {
   });
 
   describe('dataset integrity', () => {
+    it('should resolve the replacement ISO 4217 codes with their minor units', () => {
+      const additions = [
+        ['BYN', 2],
+        ['MRU', 2],
+        ['SLE', 2],
+        ['STN', 2],
+        ['SVC', 2],
+        ['UYW', 4],
+        ['VED', 2],
+        ['VES', 2],
+        ['XAD', 2],
+        ['XCG', 2],
+        ['XSU', 0],
+        ['XUA', 0],
+        ['ZWG', 2],
+      ] as const;
+
+      for (const [code, decimals] of additions) {
+        expect(CurrencyCode[code]).toBe(code);
+        expect(Currencies.get(CurrencyCode[code]).getDecimals(), code).toBe(decimals);
+      }
+    });
+
+    it('should exclude withdrawn codes from both the enum and the lookup', () => {
+      const withdrawn = ['ANG', 'BGN', 'BYR', 'CUC', 'HRK', 'LTL', 'LVL', 'MRO', 'SLL', 'STD', 'USS', 'VEF', 'XFU'];
+      for (const code of withdrawn) {
+        expect(CurrencyCode).not.toHaveProperty(code);
+        expect(() => Currencies.get(code as CurrencyCode)).toThrow(`No data for currency code ${code}.`);
+      }
+    });
+
     it('should give every currency a code, non-negative decimals and an english name', () => {
       expect(currenciesData).toHaveLength(178);
 
