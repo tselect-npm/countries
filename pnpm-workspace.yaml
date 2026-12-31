@@ -1,8 +1,12 @@
 allowBuilds:
   esbuild: true
 
-# esbuild <0.28.1 carries GHSA-g7r4-m6w7-qqqr (dev-server file read on Windows).
-# vitest still resolves into the vulnerable range, so pin it forward here until
-# it widens its own. Dev-only dependency; nothing ships to consumers.
+# Dev-only floors for advisories that vitest's dependency tree still resolves
+# into. Nothing here ships to consumers. Drop each once vitest widens its own.
+#   esbuild <0.28.1        GHSA-g7r4-m6w7-qqqr (dev-server file read on Windows)
+#   vite <8.2.5            network-exposed dev server, fs.allow bypasses, launch-editor
+#   source-map-js <1.2.2   event-loop denial of service
 overrides:
   esbuild: ">=0.28.1"
+  vite: "^8.2.5"
+  source-map-js: "^1.2.2"
