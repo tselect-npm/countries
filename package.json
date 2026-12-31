@@ -1,6 +1,6 @@
 {
   "name": "@tselect/countries",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Country, currency and language codes as TypeScript enums, with the data behind them.",
   "keywords": [
     "tselect",
